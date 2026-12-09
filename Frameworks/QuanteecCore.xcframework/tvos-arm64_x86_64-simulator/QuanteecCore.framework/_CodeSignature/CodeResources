@@ -50,7 +50,7 @@
 		</data>
 		<key>Modules/QuanteecCore.swiftmodule/arm64-apple-tvos-simulator.abi.json</key>
 		<data>
-		0mOFPO/QiIuCjkEf5ew8t367QJs=
+		VTDo92IuTRaEpfBXPi4uXrdcwtg=
 		</data>
 		<key>Modules/QuanteecCore.swiftmodule/arm64-apple-tvos-simulator.private.swiftinterface</key>
 		<data>
@@ -66,11 +66,11 @@
 		</data>
 		<key>Modules/QuanteecCore.swiftmodule/arm64-apple-tvos-simulator.swiftmodule</key>
 		<data>
-		JRz4HwKTsXWxKpwHHOswwQqmp5c=
+		adC2w7FQtW5/yiD5mo7bMD/ICLM=
 		</data>
 		<key>Modules/QuanteecCore.swiftmodule/x86_64-apple-tvos-simulator.abi.json</key>
 		<data>
-		0mOFPO/QiIuCjkEf5ew8t367QJs=
+		VTDo92IuTRaEpfBXPi4uXrdcwtg=
 		</data>
 		<key>Modules/QuanteecCore.swiftmodule/x86_64-apple-tvos-simulator.private.swiftinterface</key>
 		<data>
@@ -86,7 +86,7 @@
 		</data>
 		<key>Modules/QuanteecCore.swiftmodule/x86_64-apple-tvos-simulator.swiftmodule</key>
 		<data>
-		Po1Fe2YlX8aNFo58FYnR3/c+HD0=
+		62x+QSTp1Dgp/BbYbn7zwop/eRg=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -169,7 +169,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Ydn3A0IyxslB9/sx9IryEkeewWP0dIlmLVJ0vYne+l8=
+			LVfvLmJGbjWsWtka3mY6jU5WiET1xixFBTh6T3xL58Q=
 			</data>
 		</dict>
 		<key>Modules/QuanteecCore.swiftmodule/arm64-apple-tvos-simulator.private.swiftinterface</key>
@@ -197,14 +197,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ve1sjsprAGserh/weCR0VoMpfXSZ06DBSSgeMW66VFU=
+			RnwwQpZ1ljI84WMLf2rn9wm0RcPM0MxgWJP3gBbInm4=
 			</data>
 		</dict>
 		<key>Modules/QuanteecCore.swiftmodule/x86_64-apple-tvos-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Ydn3A0IyxslB9/sx9IryEkeewWP0dIlmLVJ0vYne+l8=
+			LVfvLmJGbjWsWtka3mY6jU5WiET1xixFBTh6T3xL58Q=
 			</data>
 		</dict>
 		<key>Modules/QuanteecCore.swiftmodule/x86_64-apple-tvos-simulator.private.swiftinterface</key>
@@ -232,7 +232,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			tba/0m2rsHLzjiqTNILqq737nKhPscAkVZ/GQOHBew4=
+			PbPOY15vGTsJft02T4R7wUgTxHuUaltLNhIP8TcrK40=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

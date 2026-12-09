@@ -50,7 +50,7 @@
 		</data>
 		<key>Modules/QuanteecCore.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		0mOFPO/QiIuCjkEf5ew8t367QJs=
+		VTDo92IuTRaEpfBXPi4uXrdcwtg=
 		</data>
 		<key>Modules/QuanteecCore.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -66,11 +66,11 @@
 		</data>
 		<key>Modules/QuanteecCore.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		fwQiqz0LEyOsKAHHyXMWeYIS/fk=
+		ZsojPOe2aY0a0huxfVBXa4GtaOQ=
 		</data>
 		<key>Modules/QuanteecCore.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		0mOFPO/QiIuCjkEf5ew8t367QJs=
+		VTDo92IuTRaEpfBXPi4uXrdcwtg=
 		</data>
 		<key>Modules/QuanteecCore.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -86,7 +86,7 @@
 		</data>
 		<key>Modules/QuanteecCore.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		+l3k2B7sZJDhUQhlU9ZLvBnfwTQ=
+		UNmWvKWuyWUd+4YjhCOcXmSy0ok=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -169,7 +169,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Ydn3A0IyxslB9/sx9IryEkeewWP0dIlmLVJ0vYne+l8=
+			LVfvLmJGbjWsWtka3mY6jU5WiET1xixFBTh6T3xL58Q=
 			</data>
 		</dict>
 		<key>Modules/QuanteecCore.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -197,14 +197,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			FnoXjBlccPocm6B9ARJGwaIHszBdUHP8wbAB1FAicC4=
+			H+WGpP+T7DdOGzzof/RHLauWvODX+t0mvlO2ZjYex+w=
 			</data>
 		</dict>
 		<key>Modules/QuanteecCore.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Ydn3A0IyxslB9/sx9IryEkeewWP0dIlmLVJ0vYne+l8=
+			LVfvLmJGbjWsWtka3mY6jU5WiET1xixFBTh6T3xL58Q=
 			</data>
 		</dict>
 		<key>Modules/QuanteecCore.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -232,7 +232,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			0vf8zDbMhmOk3Lg4mddeOivofpNGpPZOjAnDFjsH9yE=
+			DEHLHe0JvDyJYXXeBlsEA3KEHrcjgYIs4xpHzw7zE7c=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
