@@ -20680,7 +20680,7 @@
       "kind": "StringLiteral",
       "offset": 9336,
       "length": 7,
-      "value": "\"1.1.1\""
+      "value": "\"1.1.2\""
     },
     {
       "filePath": "\/Users\/attilasuto\/Work\/iOS\/Quanteec\/quanteec_iOS_plugin\/core\/QuanteecCore\/Core\/Analytics\/PlayerMetrics.swift",
@@ -21595,7 +21595,7 @@
     {
       "filePath": "\/Users\/attilasuto\/Work\/iOS\/Quanteec\/quanteec_iOS_plugin\/core\/QuanteecCore\/Core\/Services\/WebRTCClient.swift",
       "kind": "BooleanLiteral",
-      "offset": 7293,
+      "offset": 8887,
       "length": 5,
       "value": "false"
     },

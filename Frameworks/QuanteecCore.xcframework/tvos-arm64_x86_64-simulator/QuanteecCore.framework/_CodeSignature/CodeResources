@@ -42,7 +42,11 @@
 		</data>
 		<key>Headers/QuanteecCore.h</key>
 		<data>
-		hvxAfdDqV4GZe1drCqUh/b2fX2s=
+		sNTivh04+Xud9xYY9EdI6ZzrEvY=
+		</data>
+		<key>Headers/QuanteecObjCException.h</key>
+		<data>
+		kB153G+fzk6R3N8lwl2ujpi5uf4=
 		</data>
 		<key>Info.plist</key>
 		<data>
@@ -50,7 +54,7 @@
 		</data>
 		<key>Modules/QuanteecCore.swiftmodule/arm64-apple-tvos-simulator.abi.json</key>
 		<data>
-		VTDo92IuTRaEpfBXPi4uXrdcwtg=
+		UTvgNU+gwuvn2p3In8e1DicTxEM=
 		</data>
 		<key>Modules/QuanteecCore.swiftmodule/arm64-apple-tvos-simulator.private.swiftinterface</key>
 		<data>
@@ -66,11 +70,11 @@
 		</data>
 		<key>Modules/QuanteecCore.swiftmodule/arm64-apple-tvos-simulator.swiftmodule</key>
 		<data>
-		adC2w7FQtW5/yiD5mo7bMD/ICLM=
+		TKZ9B67xWnDbkycpf4kuAIHitnk=
 		</data>
 		<key>Modules/QuanteecCore.swiftmodule/x86_64-apple-tvos-simulator.abi.json</key>
 		<data>
-		VTDo92IuTRaEpfBXPi4uXrdcwtg=
+		UTvgNU+gwuvn2p3In8e1DicTxEM=
 		</data>
 		<key>Modules/QuanteecCore.swiftmodule/x86_64-apple-tvos-simulator.private.swiftinterface</key>
 		<data>
@@ -86,7 +90,7 @@
 		</data>
 		<key>Modules/QuanteecCore.swiftmodule/x86_64-apple-tvos-simulator.swiftmodule</key>
 		<data>
-		62x+QSTp1Dgp/BbYbn7zwop/eRg=
+		LXpHROVqQHk9ktw0QK+DaKPpdHA=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -162,14 +166,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			xfVc64hStvFWpS/NOnK//9c68MnBdT9LCee1XHDpC0Q=
+			ZfeLi6lcIga41c/SAYq7AhVAcRyKdVg3IpY6ibzrfX8=
+			</data>
+		</dict>
+		<key>Headers/QuanteecObjCException.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			eL5Gba0rQCp68KVknGsKT0WVQM8xnNCwx80U9tf1VG8=
 			</data>
 		</dict>
 		<key>Modules/QuanteecCore.swiftmodule/arm64-apple-tvos-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			LVfvLmJGbjWsWtka3mY6jU5WiET1xixFBTh6T3xL58Q=
+			P64WIlDU4v4cdsd+tZVs0x9ujBIO8QwV7Dl+PP9vGZ4=
 			</data>
 		</dict>
 		<key>Modules/QuanteecCore.swiftmodule/arm64-apple-tvos-simulator.private.swiftinterface</key>
@@ -197,14 +208,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			RnwwQpZ1ljI84WMLf2rn9wm0RcPM0MxgWJP3gBbInm4=
+			PMBIm869GGNWMqc4HO+IEDig0JksLTszk4UHCr14In8=
 			</data>
 		</dict>
 		<key>Modules/QuanteecCore.swiftmodule/x86_64-apple-tvos-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			LVfvLmJGbjWsWtka3mY6jU5WiET1xixFBTh6T3xL58Q=
+			P64WIlDU4v4cdsd+tZVs0x9ujBIO8QwV7Dl+PP9vGZ4=
 			</data>
 		</dict>
 		<key>Modules/QuanteecCore.swiftmodule/x86_64-apple-tvos-simulator.private.swiftinterface</key>
@@ -232,7 +243,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			PbPOY15vGTsJft02T4R7wUgTxHuUaltLNhIP8TcrK40=
+			FQAiJupKaNW54lXtXwOo8vAih8iZltKRi0HwXoDgZac=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
